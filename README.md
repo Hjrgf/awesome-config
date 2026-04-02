@@ -1,0 +1,2 @@
+# awesome-config
+for sharing
